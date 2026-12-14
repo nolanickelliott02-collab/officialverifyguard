@@ -342,6 +342,22 @@ section.tight { padding: 56px 0; }
 .legal th, .legal td { text-align: left; padding: 10px 12px; border: 1px solid var(--border-soft); font-size: 14px; color: var(--text-dim); }
 .legal th { color: var(--text); background: #ffffff05; }
 
+/* How-to-cancel guide (2026-12-14): larger text for older readers */
+.legal.guide { padding: 60px 24px 100px; }
+.guide p, .guide li { font-size: 17px; }
+.guide .callout {
+  background: var(--bg-elevated);
+  border: 1px solid var(--brand);
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 8px;
+}
+.guide .callout p { color: var(--text); margin: 0; }
+.guide ol.steps { padding-left: 26px; }
+.guide ol.steps li { margin-bottom: 10px; padding-left: 4px; }
+.guide ol.steps li::marker { color: var(--brand-light); font-weight: 700; }
+.guide ul li { margin-bottom: 10px; }
+
 /* Footer */
 footer.site {
   border-top: 1px solid var(--border-soft);
